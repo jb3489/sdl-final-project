@@ -6,10 +6,11 @@ import google.generativeai as genai
 import base64
 import json
 import re
+import os
 
 app = FastAPI()
 
-genai.configure(api_key="AIzaSyBPq4j9N1tvsqDMbt6F1TWumJczIlJvAFk")
+genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
 @app.get("/")
 async def home():
