@@ -71,7 +71,7 @@ async def annotate_receipt(
     text = f"Tax rate: {tax_rate}%, new total: {new_total}"
 
     font_size = max(20, int(height * 0.04))
-    font = ImageFont.truetype("arial.ttf", font_size)
+    font = ImageFont.truetype("DejaVuSans.ttf", font_size)
 
     bbox = draw.textbbox((0, 0), text, font=font)
     text_width = bbox[2] - bbox[0]
